@@ -1,1 +1,3 @@
-to be added later
+Task | Team member
+-- | --
+Doctor Diagram | Aleksia
