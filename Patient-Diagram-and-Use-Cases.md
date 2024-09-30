@@ -1,6 +1,5 @@
-### Actor: Patient
-
 # Use Cases
+### Actor: Patient
 **Use Case 1:** [Register Account](#use-case-1-register-account)<br>
 **Use Case 2:** [Log In / Out](#use-case-2-log-in--out)<br>
 **Use Case 3:** [Update Health Profile](#use-case-3-update-health-profile)<br>
