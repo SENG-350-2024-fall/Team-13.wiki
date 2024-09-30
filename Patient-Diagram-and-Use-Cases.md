@@ -18,8 +18,6 @@
   />
 </picture>
 
-![Patient Diagram](https://github.com/SENG-350-2024-fall/Team-13/blob/main/Use%20Case%20Diagrams/Patient%20Diagram.png)
-
 # PlantUML Script
 ```plantuml
 @startuml
