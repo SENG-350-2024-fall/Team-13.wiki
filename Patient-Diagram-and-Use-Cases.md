@@ -1,4 +1,23 @@
 # Patient Diagram
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="
+      https://github.com/SENG-350-2024-fall/Team-13/blob/main/Use%20Case%20Diagrams/Patient%20Diagram%20DR.png
+    "
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="
+      https://github.com/SENG-350-2024-fall/Team-13/blob/main/Use%20Case%20Diagrams/Patient%20Diagram%20WH.png
+    "
+  />
+  <img
+    alt="PlantUML"
+    src="https://github.com/SENG-350-2024-fall/Team-13/blob/main/Use%20Case%20Diagrams/Patient%20Diagram%20DR.png"
+  />
+</picture>
+
 ![Patient Diagram](https://github.com/SENG-350-2024-fall/Team-13/blob/main/Use%20Case%20Diagrams/Patient%20Diagram.png)
 
 # PlantUML Script
