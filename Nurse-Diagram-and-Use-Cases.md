@@ -8,7 +8,8 @@
 **Use Case 5:** Prepare Patient for Doctor Consultation<br>
 
 ### Use Case Diagram:
-![NurseUseCaseDiagram](https://github.com/user-attachments/assets/82d5b5c3-9e9e-4c8e-b4f7-f40837ca1927)
+![NurseUseCaseDiagram](https://github.com/user-attachments/assets/255fbbaa-e0f8-4ad0-a0e2-2583afcaef05)
+
 
 
 ### Use Case Textual Descriptions:
