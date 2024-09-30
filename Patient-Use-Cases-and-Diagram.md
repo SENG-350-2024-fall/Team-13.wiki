@@ -1,7 +1,63 @@
 # Patient Diagram
 ![Patient Diagram](https://github.com/SENG-350-2024-fall/Team-13/blob/main/Use%20Case%20Diagrams/Patient%20Diagram.png)
 
+# PlantUML Script
+```plantuml
+@startuml
+left to right direction
+actor "Patient" as patient
+rectangle "Mister ED Healthcare System" {
+  rectangle "Account Management" {
+    usecase "Register Account" as UC1
+    usecase "Log In / Out" as UC2
+  }
+  rectangle "Health Profile" {
+    usecase "Update Health Profile" as UC3
+    usecase "View Medical History" as UC11
+  }
+  rectangle "Hospital Services" {
+    usecase "Find Nearby Hospitals" as UC4
+    usecase "View Hospital Wait Times" as UC5
+    usecase "View Waitlist Position" as UC9
+    usecase "Leave Waitlist" as UC10
+  }
+  usecase "Call Emergency Hotline" as UC6
+  rectangle "Virtual Triage" {
+    usecase "Register for Virtual Triage" as UC7
+    usecase "View Triage Results" as UC8
+  }
+}
+
+patient --> UC1
+patient --> UC2
+patient --> UC4
+patient --> UC6
+patient --> UC7
+patient --> UC9
+
+UC1 ..> UC3 : includes
+UC2 ..> UC11 : includes
+UC2 ..> UC3 : includes
+UC7 ..> UC8 : includes
+UC4 <|-- UC5 : extends
+UC9 <|-- UC10 : extends
+
+@enduml
+```
+
 # Patient Use Cases
+- [Use Case 1: Register Account](#use-case-1-register-account)
+- [Use Case 2: Log In / Out](#use-case-2-log-in--out)
+- [Use Case 3: Update Health Profile](#use-case-3-update-health-profile)
+- [Use Case 4: Find Nearby Hospitals](#use-case-4-find-nearby-hospitals)
+- [Use Case 5: View Hospital Wait Times](#use-case-5-view-hospital-wait-times)
+- [Use Case 6: Call Emergency Hotline](#use-case-6-call-emergency-hotline)
+- [Use Case 7: Register for Virtual Triage](#use-case-7-register-for-virtual-triage)
+- [Use Case 8: View Triage Results](#use-case-8-view-triage-results)
+- [Use Case 9: View Waitlist Position](#use-case-9-view-waitlist-position)
+- [Use Case 10: Leave Waitlist](#use-case-10-leave-waitlist)
+- [Use Case 11: View Medical History](#use-case-11-view-medical-history)
+
 ### Use Case 1: Register Account
 | **Field**                                   | **Description**                                                                                          |
 |---------------------------------------------|----------------------------------------------------------------------------------------------------------|
