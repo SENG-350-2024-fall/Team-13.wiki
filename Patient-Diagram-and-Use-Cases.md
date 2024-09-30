@@ -1,22 +1,40 @@
+### Actor: Patient
+
+# Use Cases
+**Use Case 1:** [Register Account](#use-case-1-register-account)<br>
+**Use Case 2:** [Log In / Out](#use-case-2-log-in--out)<br>
+**Use Case 3:** [Update Health Profile](#use-case-3-update-health-profile)<br>
+**Use Case 4:** [Find Nearby Hospitals](#use-case-4-find-nearby-hospitals)<br>
+**Use Case 5:** [View Hospital Wait Times](#use-case-5-view-hospital-wait-times)<br>
+**Use Case 6:** [Call Emergency Hotline](#use-case-6-call-emergency-hotline)<br>
+**Use Case 7:** [Register for Virtual Triage](#use-case-7-register-for-virtual-triage)<br>
+**Use Case 8:** [View Triage Results](#use-case-8-view-triage-results)<br>
+**Use Case 9:** [View Waitlist Position](#use-case-9-view-waitlist-position)<br>
+**Use Case 10:** [Leave Waitlist](#use-case-10-leave-waitlist)<br>
+**Use Case 11:** [View Medical History](#use-case-11-view-medical-history)<br>
+
 # Patient Diagram
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="
-      https://github.com/SENG-350-2024-fall/Team-13/blob/main/Use%20Case%20Diagrams/Patient%20Diagram%20DR.png
-    "
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="
-      https://github.com/SENG-350-2024-fall/Team-13/blob/main/Use%20Case%20Diagrams/Patient%20Diagram%20WH.png
-    "
-  />
-  <img
-    alt="PlantUML"
-    src="https://github.com/SENG-350-2024-fall/Team-13/blob/main/Use%20Case%20Diagrams/Patient%20Diagram%20DR.png"
-  />
-</picture>
+<div align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="
+        https://github.com/SENG-350-2024-fall/Team-13/blob/main/Use%20Case%20Diagrams/Patient%20Diagram%20DR.png
+      "
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="
+        https://github.com/SENG-350-2024-fall/Team-13/blob/main/Use%20Case%20Diagrams/Patient%20Diagram%20WH.png
+      "
+    />
+    <img
+      alt="PlantUML"
+      src="https://github.com/SENG-350-2024-fall/Team-13/blob/main/Use%20Case%20Diagrams/Patient%20Diagram%20WH.png"
+    />
+  </picture>
+</div>
+
 
 # PlantUML Script
 ```plantuml
@@ -62,18 +80,7 @@ UC9 <|-- UC10 : extends
 @enduml
 ```
 
-# Patient Use Cases
-- [Use Case 1: Register Account](#use-case-1-register-account)
-- [Use Case 2: Log In / Out](#use-case-2-log-in--out)
-- [Use Case 3: Update Health Profile](#use-case-3-update-health-profile)
-- [Use Case 4: Find Nearby Hospitals](#use-case-4-find-nearby-hospitals)
-- [Use Case 5: View Hospital Wait Times](#use-case-5-view-hospital-wait-times)
-- [Use Case 6: Call Emergency Hotline](#use-case-6-call-emergency-hotline)
-- [Use Case 7: Register for Virtual Triage](#use-case-7-register-for-virtual-triage)
-- [Use Case 8: View Triage Results](#use-case-8-view-triage-results)
-- [Use Case 9: View Waitlist Position](#use-case-9-view-waitlist-position)
-- [Use Case 10: Leave Waitlist](#use-case-10-leave-waitlist)
-- [Use Case 11: View Medical History](#use-case-11-view-medical-history)
+# Use Case Tables
 
 ### Use Case 1: Register Account
 | **Field**                                   | **Description**                                                                                          |
