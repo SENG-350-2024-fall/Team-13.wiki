@@ -1,3 +1,3 @@
-Team Member|Contributions 
+| Team Member | Contributions |
 ---
-Aleksia|Class Diagram, ERD
+| Aleksia | Class Diagram, ERD |
