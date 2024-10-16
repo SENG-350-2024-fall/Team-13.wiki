@@ -32,6 +32,7 @@ LoggedIn --> NotLoggedIn : Logout
 
 @enduml
 ```
+![Doctor](https://github.com/user-attachments/assets/478457cb-2d00-4c41-badd-6eb5a5794857)
 
 # Pharmacist
 ```
