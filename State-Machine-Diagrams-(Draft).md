@@ -32,6 +32,9 @@ LoggedIn --> NotLoggedIn : Logout
 
 @enduml
 ```
+
+# Pharmacist
+```
 @startuml
 [*] --> NotLoggedIn
 
