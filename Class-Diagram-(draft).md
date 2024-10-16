@@ -1,6 +1,4 @@
-
-**textual expalination**
-this is an example of the different classes...
+```
 @startuml
 class Pharmacist {
   +viewPrescriptions()
@@ -98,6 +96,8 @@ Lab --> Doctor
 Patient --> Queue
 
 @enduml
+```
+
 ![image](https://github.com/user-attachments/assets/c453f473-df15-49f3-8686-fcef320861cb)
 
 <img width="579" alt="image" src="https://github.com/user-attachments/assets/522c1733-6bdb-4a3b-955e-826d164f1c73">
