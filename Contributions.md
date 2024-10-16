@@ -12,5 +12,6 @@ Receptionist Diagram and Use Case Description Tables| Shounit
 | Team Member | Contributions |
 | --- | --- |
 | Aleksia | Class Diagram, ERD |
+| Shaban| Collaboration Diagrams, Component Diagram |
 
 
