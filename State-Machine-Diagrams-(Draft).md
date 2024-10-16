@@ -66,51 +66,58 @@ Dashboard --> LoginPrompt : Logout
 # Pharmacist
 ```
 @startuml
-[*] --> NotLoggedIn
+[*] --> LoginPrompt
 
-state NotLoggedIn {
-  [*] --> LoginPrompt
-  LoginPrompt --> AuthenticatingCredentials : Enter Credentials
-  AuthenticatingCredentials --> LoginPrompt : Invalid Credentials
+state LoginPrompt {
+    [*] --> WaitingForCredentials
+    WaitingForCredentials --> AuthenticatingCredentials : Enter Credentials
+    AuthenticatingCredentials --> WaitingForCredentials : Invalid Credentials
 }
 
-NotLoggedIn --> LoggedIn : Successful Login
+state Dashboard {
+    [*] --> ViewingQueue
+}
 
-state LoggedIn {
-  [*] --> Dashboard
-
-  state PrescriptionManagement {
-    [*] --> WaitingForPrescription
-    WaitingForPrescription --> ReviewingPrescription : New Prescription/Recommendation
-    ReviewingPrescription --> PreparingMedication : Approve Prescription
+state PrescriptionManagement {
+    [*] --> ReviewingPrescription
     ReviewingPrescription --> QueryingPrescriber : Need Clarification
-    QueryingPrescriber --> ReviewingPrescription : Received Clarification
-    PreparingMedication --> MedicationReady : Medication Prepared
-  }
-
-  state PatientInteraction {
-    [*] --> ProvidingWaitTime
-    ProvidingWaitTime --> PreparingMedication : Begin Preparation
-    MedicationReady --> NotifyingPatient : Medication Ready
-  }
-
-  state Prescribing {
-    [*] --> SelectingMedication
-    SelectingMedication --> EnteringDosage : Medication Selected
-    EnteringDosage --> UpdatingPatientRecords : Dosage Entered
-  }
-
-  Dashboard --> PrescriptionManagement : Access Prescriptions
-  Dashboard --> PatientInteraction : Patient Inquiry
-  Dashboard --> Prescribing : Prescribe OTC Medication
+    QueryingPrescriber --> ReviewingPrescription : Received Response
+    ReviewingPrescription --> PreparingMedication : Approved
+    PreparingMedication --> MedicationReady : Preparation Complete
 }
 
-LoggedIn --> NotLoggedIn : Logout
+state PatientInteraction {
+    [*] --> CalculatingWaitTime
+    CalculatingWaitTime --> NotifyingPatient : Medication Ready
+    CalculatingWaitTime --> UpdateWaitTime : Status Changed
+    UpdateWaitTime --> CalculatingWaitTime
+}
+
+state OTCPrescribing {
+    [*] --> ReviewingPatientHistory
+    ReviewingPatientHistory --> SelectingMedication
+    SelectingMedication --> EnteringDosage
+    EnteringDosage --> PreparingMedication
+}
+
+' Main Flow
+LoginPrompt --> Dashboard : Successful Login
+Dashboard --> LoginPrompt : Logout
+
+' Dashboard Connections
+Dashboard --> PrescriptionManagement : Handle Prescription
+Dashboard --> PatientInteraction : Patient Request
+Dashboard --> OTCPrescribing : OTC Medicine Request
+
+' Return Flows
+PrescriptionManagement --> Dashboard : Complete
+PatientInteraction --> Dashboard : Complete
+OTCPrescribing --> Dashboard : Complete
 
 @enduml
 ```
 
-![Pharmacist](https://github.com/user-attachments/assets/e1daaca4-1cc2-49b3-b0f7-a4a06de65f86)
+![Pharmacist](https://github.com/user-attachments/assets/509025a5-c689-4d43-80d9-7a25905c1534)
 
 # Nurse
 ```
