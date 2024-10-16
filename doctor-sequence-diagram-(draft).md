@@ -1,3 +1,4 @@
+```
 @startuml
 actor Doctor
 actor Patient
@@ -17,5 +18,5 @@ Pharmacist -> Patient: Notify that medication is ready
 
 Patient -> System: Receives notification
 @enduml
-
+```
 ![image](https://github.com/user-attachments/assets/d787dc7f-3e7b-49e3-a6ef-49652a702085)
