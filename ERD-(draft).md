@@ -1,3 +1,4 @@
+```
 @startuml
 object patient
 patient : patient_id
@@ -74,6 +75,6 @@ doctor --{ labtest
 patient --{ notification
 receptionist --{ notification
 
-
 @enduml
+```
 ![image](https://github.com/user-attachments/assets/14af5d05-ebbe-4b35-ab21-96c3557b7b31)
