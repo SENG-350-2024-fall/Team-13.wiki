@@ -32,10 +32,6 @@ LoggedIn --> NotLoggedIn : Logout
 
 @enduml
 ```
-![Doctor](https://github.com/user-attachments/assets/478457cb-2d00-4c41-badd-6eb5a5794857)
-
-# Pharmacist
-```
 @startuml
 [*] --> NotLoggedIn
 
@@ -49,25 +45,31 @@ NotLoggedIn --> LoggedIn : Successful Login
 
 state LoggedIn {
   [*] --> Dashboard
-  
-  Dashboard --> PrescriptionManagement : Access Prescriptions
-  Dashboard --> PatientNotification : Initiate Notification
-  
+
   state PrescriptionManagement {
     [*] --> WaitingForPrescription
-    WaitingForPrescription --> ViewingPrescription : New Prescription Notification
-    ViewingPrescription --> PreparingMedication : Verify Prescription
+    WaitingForPrescription --> ReviewingPrescription : New Prescription/Recommendation
+    ReviewingPrescription --> PreparingMedication : Approve Prescription
+    ReviewingPrescription --> QueryingPrescriber : Need Clarification
+    QueryingPrescriber --> ReviewingPrescription : Received Clarification
     PreparingMedication --> MedicationReady : Medication Prepared
   }
 
-  state PatientNotification {
-    [*] --> ComposingNotification
-    ComposingNotification --> SendingNotification : Notification Composed
-    SendingNotification --> NotificationSent : Send Notification
+  state PatientInteraction {
+    [*] --> ProvidingWaitTime
+    ProvidingWaitTime --> PreparingMedication : Begin Preparation
+    MedicationReady --> NotifyingPatient : Medication Ready
   }
-  
-  MedicationReady --> PatientNotification : Initiate Notification
-  NotificationSent --> Dashboard : Return to Dashboard
+
+  state Prescribing {
+    [*] --> SelectingMedication
+    SelectingMedication --> EnteringDosage : Medication Selected
+    EnteringDosage --> UpdatingPatientRecords : Dosage Entered
+  }
+
+  Dashboard --> PrescriptionManagement : Access Prescriptions
+  Dashboard --> PatientInteraction : Patient Inquiry
+  Dashboard --> Prescribing : Prescribe OTC Medication
 }
 
 LoggedIn --> NotLoggedIn : Logout
@@ -75,4 +77,5 @@ LoggedIn --> NotLoggedIn : Logout
 @enduml
 ```
 
-![Pharmacist](https://github.com/user-attachments/assets/6bc86d26-b440-4fdd-8fb5-69c8ffb3d0b0)
+![Pharmacist](https://github.com/user-attachments/assets/e1daaca4-1cc2-49b3-b0f7-a4a06de65f86)
+
