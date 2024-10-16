@@ -1,38 +1,67 @@
 # Doctor
 ```
 @startuml
-[*] --> NotLoggedIn
+[*] --> LoginPrompt
 
-state NotLoggedIn {
-  [*] --> LoginPrompt
-  LoginPrompt --> AuthenticatingCredentials : Enter Credentials
-  AuthenticatingCredentials --> LoginPrompt : Invalid Credentials
+state LoginPrompt {
+    [*] --> WaitingForCredentials
+    WaitingForCredentials --> AuthenticatingCredentials : Enter Credentials
+    AuthenticatingCredentials --> WaitingForCredentials : Invalid Credentials
 }
 
-state LoggedIn {
-  [*] --> Dashboard
-  
-  Dashboard --> ReviewTriageResults : Select Patient
-  Dashboard --> PrescribeMedication : Select Patient
-  Dashboard --> OrderLabTests : Select Patient
-  Dashboard --> ProvideMedicalAdvice : Select Patient
-  
-  ReviewTriageResults --> ConfirmResults : Review Complete
-  ConfirmResults --> Dashboard : Results Confirmed
-  
-  PrescribeMedication --> Dashboard : Prescription Completed
-  
-  OrderLabTests --> Dashboard : Tests Ordered
-  
-  ProvideMedicalAdvice --> Dashboard : Advice Provided
+state Dashboard {
+    [*] --> ViewingPatientList
+    ViewingPatientList --> PatientSelected : Select Patient
 }
 
-NotLoggedIn --> LoggedIn : Successful Login
-LoggedIn --> NotLoggedIn : Logout
+state TriageManagement {
+    [*] --> ReviewingTriageResults
+    ReviewingTriageResults --> EditingTriageResults : Need Changes
+    EditingTriageResults --> ConfirmingTriageResults : Edits Complete
+    ReviewingTriageResults --> ConfirmingTriageResults : No Changes Needed
+    ConfirmingTriageResults --> TriageComplete : Results Confirmed
+}
+
+state TreatmentManagement {
+    [*] --> AssessingPatient
+    AssessingPatient --> OrderingLabTests : Tests Needed
+    AssessingPatient --> ProvidingMedicalAdvice : Advice Needed
+    AssessingPatient --> PrescribingMedication : Medication Needed
+    
+    OrderingLabTests --> ViewingLabResults : Test Results Ready
+    ViewingLabResults --> AssessingPatient : Review Complete
+    
+    ProvidingMedicalAdvice --> AssessingPatient : Advice Given
+    
+    state PrescribingMedication {
+        [*] --> WritingPrescription
+        WritingPrescription --> SendingToPharmacist : Prescription Complete
+        SendingToPharmacist --> PrescriptionComplete : Notification Sent
+    }
+}
+
+state AppointmentManagement {
+    [*] --> ViewingSchedule
+    ViewingSchedule --> CheckingAvailability : New Appointment
+    CheckingAvailability --> SchedulingAppointment : Slot Available
+    SchedulingAppointment --> AppointmentComplete : Appointment Scheduled
+}
+
+LoginPrompt --> Dashboard : Successful Login
+
+Dashboard --> TriageManagement : Review Triage
+Dashboard --> TreatmentManagement : Treat Patient
+Dashboard --> AppointmentManagement : Manage Appointments
+
+TriageComplete --> Dashboard
+PrescriptionComplete --> Dashboard
+AppointmentComplete --> Dashboard
+
+Dashboard --> LoginPrompt : Logout
 
 @enduml
 ```
-![Doctor](https://github.com/user-attachments/assets/478457cb-2d00-4c41-badd-6eb5a5794857)
+![Doctor](https://github.com/user-attachments/assets/6fd5852f-3618-43f0-9289-f99b54ec0e70)
 
 # Pharmacist
 ```
