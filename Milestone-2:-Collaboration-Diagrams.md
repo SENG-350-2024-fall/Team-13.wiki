@@ -19,8 +19,18 @@ The Patient updates their health profile through the Health Record System, which
 
 
 ![AccountRegistration](https://github.com/user-attachments/assets/939356cb-c777-48f1-8657-7f235b3542c6)
+
+
 ![LogginIn](https://github.com/user-attachments/assets/0575e5a2-24b0-42c8-938a-85c76a0301b0)
+
+
 ![VirtualTriageRegister](https://github.com/user-attachments/assets/4a25dc82-df59-40c0-b9ce-d688a5ffaa44)
+
+
 ![ViewTriageResults](https://github.com/user-attachments/assets/a9601c69-d427-4573-ae55-8c531aa9e801)
+
+
 ![ViewWaitlist](https://github.com/user-attachments/assets/730a9443-dbcf-42fa-8570-4214d62b34fb)
+
+
 ![EditHealthProfile](https://github.com/user-attachments/assets/990f2129-aca7-4f84-b50f-4bffef017210)
