@@ -26,7 +26,6 @@ The Patient updates their health profile through the Health Record System, which
 
 ![VirtualTriageRegister](https://github.com/user-attachments/assets/4a25dc82-df59-40c0-b9ce-d688a5ffaa44)
 
-![image](https://github.com/user-attachments/assets/efbdd436-4317-4fd2-99db-a533bd74e8a8)
 
 ![ViewWaitlist](https://github.com/user-attachments/assets/730a9443-dbcf-42fa-8570-4214d62b34fb)
 
