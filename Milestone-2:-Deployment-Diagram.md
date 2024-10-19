@@ -1,0 +1,2 @@
+The patient device has the Mister Ed application, which is connected to the patient records database. The receptionist also has access to the database and can confirm the given information, send out notifications, add to the waitlist, and schedule appointments into the doctors' schedule which is in the doctors' device. The waitlist is also connected to virtual triage so people at the top can get into it and triage with the nurse.
+<img width="798" alt="Screenshot 2024-10-19 at 3 55 15 PM" src="https://github.com/user-attachments/assets/459166bd-ab09-45b6-b703-28e1efb8dc54">
