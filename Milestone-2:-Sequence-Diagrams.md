@@ -31,34 +31,37 @@ The patient views their triage request status. The system retrieves the request 
 #### Prescription Request (Patient, Pharmacist)
 The patient sends a prescription request, which is forwarded by the system to the pharmacist. The pharmacist reviews the request and either processes it or sends a response. The system updates the patient on the status of the request.
 
-![Screenshot 2024-10-16 153851](https://github.com/user-attachments/assets/0141e472-1d68-4a7a-be7e-4e8252eec505)
+![image](https://github.com/user-attachments/assets/51a3271e-c1f2-44d9-8da8-6a8c2e391f5a)
 
 
 #### Access Patient Profile (Doctor/Nurse)
 A doctor or nurse requests access to a patient's profile. The system retrieves the relevant information from the database and displays it to the doctor or nurse.
 
+![image](https://github.com/user-attachments/assets/56429ffb-6088-491f-aed6-6f1b37796e60)
 
 
 
 #### Update Triage Status (Nurse)
 The nurse updates the patient's triage status. The updated information is sent to the system, which stores it in the database and confirms the update with the nurse.
 
-![Screenshot 2024-10-16 153921](https://github.com/user-attachments/assets/4fbf34f9-4c12-42b4-9ac1-a3323bd083a7)
+![image](https://github.com/user-attachments/assets/3d071985-f515-4e37-996f-01a891e87d50)
 
 
 #### Consultation (Doctor)
 The doctor initiates a consultation with the patient. During this interaction, the doctor may update the patient's medical information, which the system saves in the database and confirms to the doctor.
 
-![Screenshot 2024-10-16 153936](https://github.com/user-attachments/assets/165156ec-3e0d-4b4d-83bf-3571bf4dc8c4)
+![image](https://github.com/user-attachments/assets/d0a782c3-926a-4973-a595-c3d74ab93585)
 
 
 #### Prescription Approval (Doctor)
 The doctor reviews a prescription request and either approves or denies it. The system updates the prescription status in the database and informs the pharmacist or patient of the decision.
 
-![Screenshot 2024-10-16 153949](https://github.com/user-attachments/assets/a43ff964-e7f7-42e3-a54f-6dd18f1213f4)
+![image](https://github.com/user-attachments/assets/335a535c-e01e-437a-9a6e-c2dc55940172)
 
 
 #### Schedule Appointment (Patient/Receptionist)
 The patient or receptionist schedules an appointment. The system checks availability, stores the appointment details in the database, and confirms the appointment with the patient.
 
-![Screenshot 2024-10-16 154010](https://github.com/user-attachments/assets/5c41f215-b30f-46c2-b9d9-4a0dc1a2014e)
+![image](https://github.com/user-attachments/assets/e938d402-b240-4487-b823-e2aa720cf464)
+
+
