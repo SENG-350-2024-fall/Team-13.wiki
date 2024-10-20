@@ -13,7 +13,7 @@ Receptionist Diagram and Use Case Description Tables| Shounit
 | --- | --- |
 | Aleksia | Class Diagram, ERD |
 | Arfaz | State Machine Diagrams |
-| Shaban | Collaboration Diagrams, Component Diagram |
+| Shaban | Collaboration Diagrams + textual description, Component Diagram + textual description |
 | Isaak | Sequence Diagrams, Data Flow Diagrams |
 
 
