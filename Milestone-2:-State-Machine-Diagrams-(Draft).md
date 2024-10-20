@@ -65,6 +65,7 @@ Dashboard --> LoginPrompt : Logout
 ![Doctor](https://github.com/user-attachments/assets/6fd5852f-3618-43f0-9289-f99b54ec0e70)
 
 # Pharmacist
+This diagram shows the pharmacy system, which starts with **LoginPrompt**. After logging in successfully, the user sees the Dashboard where they can handle prescriptions, manage patients, or process medicine requests. In **PrescriptionManagement**, prescriptions are reviewed, clarified, prepared, and marked ready. **PatientInteraction** calculates wait times and notifies patients when their medication is ready. **OTCPrescribing** reviews patient history, selects medication, and prepares it. Once a task is complete, the user returns to the dashboard.
 ```
 @startuml
 [*] --> LoginPrompt
