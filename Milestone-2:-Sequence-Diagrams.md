@@ -11,6 +11,7 @@ The patient logs in by inputting their credentials. If the credentials are valid
 
 
 #### Update Health Profile (Patient)
+The user can go to the health profile section and update their information. The update then gets saved to the data base and confirmed. 
 
 ![Screenshot 2024-10-16 153821](https://github.com/user-attachments/assets/97b8318c-61fd-44ff-a63a-aee5e2bdaa75)
 
