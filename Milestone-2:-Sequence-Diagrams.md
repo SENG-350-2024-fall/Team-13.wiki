@@ -25,7 +25,7 @@ The patient requests to view hospital information. The system retrieves the rele
 #### View Triage Request (Patient)
 The patient views their triage request status. The system retrieves the request status from the database and shows it to the patient.
 
-![Screenshot 2024-10-16 153840](https://github.com/user-attachments/assets/a217500e-ff0f-4693-83e6-b5c9fbb8e585)
+![Screenshot 2024-10-16 153907](https://github.com/user-attachments/assets/07d5222a-f96f-455b-9732-5bfaca518b75)
 
 
 #### Prescription Request (Patient, Pharmacist)
@@ -37,7 +37,7 @@ The patient sends a prescription request, which is forwarded by the system to th
 #### Access Patient Profile (Doctor/Nurse)
 A doctor or nurse requests access to a patient's profile. The system retrieves the relevant information from the database and displays it to the doctor or nurse.
 
-![Screenshot 2024-10-16 153907](https://github.com/user-attachments/assets/07d5222a-f96f-455b-9732-5bfaca518b75)
+
 
 
 #### Update Triage Status (Nurse)
