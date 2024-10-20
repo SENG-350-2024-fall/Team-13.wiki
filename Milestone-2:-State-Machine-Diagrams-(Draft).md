@@ -247,6 +247,7 @@ LoggedIn --> NotLoggedIn : Logout
 ![Receptionist](https://github.com/user-attachments/assets/cabf0015-9844-4fde-9e00-ee1de5ad562c)
 
 # Patient
+This diagram shows workflow for patient's interaction with the system. They will start as **NotLoggedIn**, and then can log in with **LoginPrompt**, or register as a new user. After login is successful, they will have access to **Dashboard**. **AccountManagement** allows user to view and update their health profile. **HospitalServices** lets them search hospital and check details. **EmergencyServices** connects them with an emergency hotline. **VirtualTriage** lets the user submit their symptoms and view triage results. **WaitlistManagement** checks users waitlist position with of leaving the waitlist. **MedicalRecords** lets them view their medical history. User returns to **NotLoggedIn** after logging out. 
 ```
 @startuml
 [*] --> NotLoggedIn
