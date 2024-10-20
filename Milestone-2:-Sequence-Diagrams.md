@@ -1,4 +1,5 @@
 #### Account Registration (Patient)
+This diagram explains the interactions the patient must perform to register for an account using our system. First, the patient must click register and then input their information, which the database checks. If the username is not already taken, the user account information gets stored and the user can sign in. If not, the user is prompted to create a different username.
 
 ![Screenshot 2024-10-16 153732](https://github.com/user-attachments/assets/0a427927-f05a-4340-b0e0-16c72b7ad591)
 
