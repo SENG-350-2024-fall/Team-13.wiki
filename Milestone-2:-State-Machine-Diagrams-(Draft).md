@@ -65,7 +65,7 @@ Dashboard --> LoginPrompt : Logout
 ![Doctor](https://github.com/user-attachments/assets/6fd5852f-3618-43f0-9289-f99b54ec0e70)
 
 # Pharmacist
-This diagram shows the pharmacy system, which starts with **LoginPrompt**. After logging in successfully, the user sees the Dashboard where they can handle prescriptions, manage patients, or process medicine requests. In **PrescriptionManagement**, prescriptions are reviewed, clarified, prepared, and marked ready. **PatientInteraction** calculates wait times and notifies patients when their medication is ready. **OTCPrescribing** reviews patient history, selects medication, and prepares it. Once a task is complete, the user returns to the dashboard.
+This diagram shows the pharmacy system, which starts with **LoginPrompt**. After logging in successfully, the user sees the Dashboard where they can handle prescriptions, manage patients, or process medicine requests. In **PrescriptionManagement**, prescriptions are reviewed, clarified, prepared, and marked ready. **PatientInteraction** calculates wait times and notifies patients when their medication is ready. **OTCPrescribing** reviews patient history, selects medication, and prepares it. Once a task is complete, the user returns to the dashboard. User returns to **NotLoggedIn** after logging out.
 ```
 @startuml
 [*] --> LoginPrompt
@@ -122,7 +122,7 @@ OTCPrescribing --> Dashboard : Complete
 ![Pharmacist](https://github.com/user-attachments/assets/509025a5-c689-4d43-80d9-7a25905c1534)
 
 # Nurse
-This diagram shows the workflow for managing different emergency department tasks. Users will begin at the **LoginPrompt** page and will enter credentials. Once logged in, they will be in a **LoggedIn** state which will allow them to access the **Dashboard**. In **VirtualTriage**, users will interview patients, gather information such as symptoms, assess priority, and decide actions. **MonitoringED** reviews the waiting queue, coordinating with the receptionist to manage and adjust queues/priorities. **ManagingBeds** lets suers check bed availability, update bed status, and manage admissions. **PatientMonitoring** checks patients status, documenting observations, and consulting a doctor if needed. In **PreparingForConsultation**, users review patient records and update any information needed, such as updating missing records, and then user notifies the doctor when the patient is ready. 
+This diagram shows the workflow for managing different emergency department tasks. Users will begin at the **LoginPrompt** page and will enter credentials. Once logged in, they will be in a **LoggedIn** state which will allow them to access the **Dashboard**. In **VirtualTriage**, users will interview patients, gather information such as symptoms, assess priority, and decide actions. **MonitoringED** reviews the waiting queue, coordinating with the receptionist to manage and adjust queues/priorities. **ManagingBeds** lets suers check bed availability, update bed status, and manage admissions. **PatientMonitoring** checks patients status, documenting observations, and consulting a doctor if needed. In **PreparingForConsultation**, users review patient records and update any information needed, such as updating missing records, and then user notifies the doctor when the patient is ready. User returns to **NotLoggedIn** after logging out.
 ```
 @startuml
 [*] --> NotLoggedIn
@@ -185,7 +185,7 @@ LoggedIn --> NotLoggedIn : Logout
 ![Nurse](https://github.com/user-attachments/assets/f0d6f89b-ebeb-461e-a7f3-ec682e0122d8)
 
 # Receptionist
-This diagram shows the workflow for managing patients. It starts with the **NotLoggedIn** state and after logging in at **LoginPrompt**, users will have access to the dashboard. **PatientRegistration**, users collect and verify patient information before adding them to the waitlist. **AppointmentScheduling** checks the doctors availability, proposes slots, and confirms appointments. **PatientNotification** sends and confirms notifications. **WaitListManagement** allows users to view, update, or reorder the waitlist. 
+This diagram shows the workflow for managing patients. It starts with the **NotLoggedIn** state and after logging in at **LoginPrompt**, users will have access to the dashboard. **PatientRegistration**, users collect and verify patient information before adding them to the waitlist. **AppointmentScheduling** checks the doctors availability, proposes slots, and confirms appointments. **PatientNotification** sends and confirms notifications. **WaitListManagement** allows users to view, update, or reorder the waitlist. User returns to **NotLoggedIn** after logging out.
 ```
 @startuml
 [*] --> NotLoggedIn
