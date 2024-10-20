@@ -185,6 +185,7 @@ LoggedIn --> NotLoggedIn : Logout
 ![Nurse](https://github.com/user-attachments/assets/f0d6f89b-ebeb-461e-a7f3-ec682e0122d8)
 
 # Receptionist
+This diagram shows the workflow for managing patients. It starts with the **NotLoggedIn** state and after logging in at **LoginPrompt**, users will have access to the dashboard. **PatientRegistration**, users collect and verify patient information before adding them to the waitlist. **AppointmentScheduling** checks the doctors availability, proposes slots, and confirms appointments. **PatientNotification** sends and confirms notifications. **WaitListManagement** allows users to view, update, or reorder the waitlist. 
 ```
 @startuml
 [*] --> NotLoggedIn
