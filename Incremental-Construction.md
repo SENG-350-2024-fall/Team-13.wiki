@@ -6,10 +6,22 @@
 
 
 #### Milestone 3 Outcomes:
-
-- everything works but it is just a moke
-
+The following work as mokes without a database:
+- Appointments
+- Lab Results
+- Messages/notifications
+- Presciptions/medication
+- Patient Records
+- Referrals
+Add more the following actors:
+- Pharmasist 
+- Receptionist
 
 #### Milestone 4 Outcomes:
-
-- everything actually does things
+Add the following databases:
+- Accounts (including: usernames and passwords)
+- Appointments scheduled (linked to accounts with ids)
+- Messages
+- Prescriptions
+- Referals
+- Lab Results 
