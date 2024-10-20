@@ -5,6 +5,7 @@ This diagram explains the interactions the patient must perform to register for 
 
 
 #### Login (Patient)
+The patient logs in by inputting their credentials. If the credentials are valid, the patient is redirected to the homepage. If they are not valid, the user is given an error message. Once the patient wants to leave, they can log out.
 
 ![Screenshot 2024-10-16 153807](https://github.com/user-attachments/assets/7fe6e592-682d-4a5d-8648-b06c87fd4c24)
 
