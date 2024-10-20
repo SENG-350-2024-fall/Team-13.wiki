@@ -122,6 +122,7 @@ OTCPrescribing --> Dashboard : Complete
 ![Pharmacist](https://github.com/user-attachments/assets/509025a5-c689-4d43-80d9-7a25905c1534)
 
 # Nurse
+This diagram shows the workflow for managing different emergency department tasks. Users will begin at the **LoginPrompt** page and will enter credentials. Once logged in, they will be in a **LoggedIn** state which will allow them to access the **Dashboard**. In **VirtualTriage**, users will interview patients, gather information such as symptoms, assess priority, and decide actions. **MonitoringED** reviews the waiting queue, coordinating with the receptionist to manage and adjust queues/priorities. **ManagingBeds** lets suers check bed availability, update bed status, and manage admissions. **PatientMonitoring** checks patients status, documenting observations, and consulting a doctor if needed. In **PreparingForConsultation**, users review patient records and update any information needed, such as updating missing records, and then user notifies the doctor when the patient is ready. 
 ```
 @startuml
 [*] --> NotLoggedIn
