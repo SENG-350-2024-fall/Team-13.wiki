@@ -1,6 +1,6 @@
 # Doctor
-```
 This diagram shows all the different states the doctor goes through preforming different tasks such as log-in, triage management, treatment management, and appointment managment.
+```
 @startuml
 [*] --> LoginPrompt
 
