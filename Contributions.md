@@ -15,6 +15,7 @@ Receptionist Diagram and Use Case Description Tables| Shounit
 | Arfaz | State Machine Diagrams |
 | Shaban | Collaboration Diagrams + textual description, Component Diagram + textual description |
 | Isaak | Sequence Diagrams, Data Flow Diagrams |
+| Shounit | Activity Diagram + textual description, Deployment Diagram + textual description |
 
 
 
