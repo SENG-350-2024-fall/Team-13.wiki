@@ -1,6 +1,26 @@
-# Doctor
-This diagram shows all the different states the doctor goes through preforming different tasks such as log-in, triage management, treatment management, and appointment managment.
-```
+# Medical System Diagrams
+
+This Wiki provides an overview of the different actors in the medical system: Doctor, Pharmacist, Nurse, Receptionist, and Patient. Each section contains a clickable link to the corresponding diagram and detailed code.
+
+## Links
+
+### [Doctor Diagram](#doctor-diagram)
+### [Pharmacist Diagram](#pharmacist-diagram)
+### [Nurse Diagram](#nurse-diagram)
+### [Receptionist Diagram](#receptionist-diagram)
+### [Patient Diagram](#patient-diagram)
+
+---
+
+## Diagrams and Code
+
+### Doctor Diagram
+![Doctor](https://github.com/user-attachments/assets/6fd5852f-3618-43f0-9289-f99b54ec0e70)
+
+<details>
+  <summary>Click to view code</summary>
+
+```plantuml
 @startuml
 [*] --> LoginPrompt
 
@@ -59,14 +79,20 @@ PrescriptionComplete --> Dashboard
 AppointmentComplete --> Dashboard
 
 Dashboard --> LoginPrompt : Logout
-
 @enduml
 ```
-![Doctor](https://github.com/user-attachments/assets/6fd5852f-3618-43f0-9289-f99b54ec0e70)
 
-# Pharmacist
-This diagram shows the pharmacy system, which starts with **LoginPrompt**. After logging in successfully, the user sees the Dashboard where they can handle prescriptions, manage patients, or process medicine requests. In **PrescriptionManagement**, prescriptions are reviewed, clarified, prepared, and marked ready. **PatientInteraction** calculates wait times and notifies patients when their medication is ready. **OTCPrescribing** reviews patient history, selects medication, and prepares it. Once a task is complete, the user returns to the dashboard. User returns to **NotLoggedIn** after logging out.
-```
+</details>
+
+---
+
+### Pharmacist Diagram
+![Pharmacist](https://github.com/user-attachments/assets/509025a5-c689-4d43-80d9-7a25905c1534)
+
+<details>
+  <summary>Click to view code</summary>
+
+```plantuml
 @startuml
 [*] --> LoginPrompt
 
@@ -102,28 +128,30 @@ state OTCPrescribing {
     EnteringDosage --> PreparingMedication
 }
 
-' Main Flow
 LoginPrompt --> Dashboard : Successful Login
 Dashboard --> LoginPrompt : Logout
 
-' Dashboard Connections
 Dashboard --> PrescriptionManagement : Handle Prescription
 Dashboard --> PatientInteraction : Patient Request
 Dashboard --> OTCPrescribing : OTC Medicine Request
 
-' Return Flows
 PrescriptionManagement --> Dashboard : Complete
 PatientInteraction --> Dashboard : Complete
 OTCPrescribing --> Dashboard : Complete
-
 @enduml
 ```
 
-![Pharmacist](https://github.com/user-attachments/assets/509025a5-c689-4d43-80d9-7a25905c1534)
+</details>
 
-# Nurse
-This diagram shows the workflow for managing different emergency department tasks. Users will begin at the **LoginPrompt** page and will enter credentials. Once logged in, they will be in a **LoggedIn** state which will allow them to access the **Dashboard**. In **VirtualTriage**, users will interview patients, gather information such as symptoms, assess priority, and decide actions. **MonitoringED** reviews the waiting queue, coordinating with the receptionist to manage and adjust queues/priorities. **ManagingBeds** lets suers check bed availability, update bed status, and manage admissions. **PatientMonitoring** checks patients status, documenting observations, and consulting a doctor if needed. In **PreparingForConsultation**, users review patient records and update any information needed, such as updating missing records, and then user notifies the doctor when the patient is ready. User returns to **NotLoggedIn** after logging out.
-```
+---
+
+### Nurse Diagram
+![Nurse](https://github.com/user-attachments/assets/f0d6f89b-ebeb-461e-a7f3-ec682e0122d8)
+
+<details>
+  <summary>Click to view code</summary>
+
+```plantuml
 @startuml
 [*] --> NotLoggedIn
 
@@ -178,15 +206,20 @@ state LoggedIn {
 
 NotLoggedIn --> LoggedIn : Successful Login
 LoggedIn --> NotLoggedIn : Logout
-
 @enduml
 ```
 
-![Nurse](https://github.com/user-attachments/assets/f0d6f89b-ebeb-461e-a7f3-ec682e0122d8)
+</details>
 
-# Receptionist
-This diagram shows the workflow for managing patients. It starts with the **NotLoggedIn** state and after logging in at **LoginPrompt**, users will have access to the dashboard. **PatientRegistration**, users collect and verify patient information before adding them to the waitlist. **AppointmentScheduling** checks the doctors availability, proposes slots, and confirms appointments. **PatientNotification** sends and confirms notifications. **WaitListManagement** allows users to view, update, or reorder the waitlist. User returns to **NotLoggedIn** after logging out.
-```
+---
+
+### Receptionist Diagram
+![Receptionist](https://github.com/user-attachments/assets/cabf0015-9844-4fde-9e00-ee1de5ad562c)
+
+<details>
+  <summary>Click to view code</summary>
+
+```plantuml
 @startuml
 [*] --> NotLoggedIn
 
@@ -240,15 +273,20 @@ state LoggedIn {
 
 NotLoggedIn --> LoggedIn : Successful Login
 LoggedIn --> NotLoggedIn : Logout
-
 @enduml
 ```
 
-![Receptionist](https://github.com/user-attachments/assets/cabf0015-9844-4fde-9e00-ee1de5ad562c)
+</details>
 
-# Patient
-This diagram shows workflow for patient's interaction with the system. They will start as **NotLoggedIn**, and then can log in with **LoginPrompt**, or register as a new user. After login is successful, they will have access to **Dashboard**. **AccountManagement** allows user to view and update their health profile. **HospitalServices** lets them search hospital and check details. **EmergencyServices** connects them with an emergency hotline. **VirtualTriage** lets the user submit their symptoms and view triage results. **WaitlistManagement** checks users waitlist position with of leaving the waitlist. **MedicalRecords** lets them view their medical history. User returns to **NotLoggedIn** after logging out. 
-```
+---
+
+### Patient Diagram
+![Patient](https://github.com/user-attachments/assets/80669157-3a4d-40c4-a214-efb3275e0699)
+
+<details>
+  <summary>Click to view code</summary>
+
+```plantuml
 @startuml
 [*] --> NotLoggedIn
 
@@ -270,7 +308,9 @@ state LoggedIn {
   
   state HospitalServices {
     [*] --> SearchingHospitals
-    SearchingHospitals --> ViewingHospitalDetails : Select Hospital
+    SearchingHospitals
+
+ --> ViewingHospitalDetails : Select Hospital
     ViewingHospitalDetails --> ViewingWaitTimes : Check Wait Times
   }
   
@@ -306,8 +346,7 @@ state LoggedIn {
 NotLoggedIn --> LoggedIn : Successful Login
 LoggedIn --> NotLoggedIn : Logout
 RegistrationForm --> LoggedIn : Account Created
-
 @enduml
 ```
 
-![Patient](https://github.com/user-attachments/assets/80669157-3a4d-40c4-a214-efb3275e0699)
+</details>
