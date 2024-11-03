@@ -3,6 +3,7 @@
 #### 1. Checklist for Evaluation:
 
 - [ ] System regularly sends heartbeat signals for the status of core services
+- [ ] System detects if a heartbeat signal is missed
 
 #### 2. Tactic:
 
