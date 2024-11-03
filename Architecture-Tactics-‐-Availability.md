@@ -2,6 +2,8 @@
 
 #### 1. Checklist for Evaluation:
 
+- [ ] System regularly sends heartbeat signals for the status of core services
+
 #### 2. Tactic:
 
 #### 3. Design Manifestation:
