@@ -6,7 +6,7 @@
 
 
 #### Milestone 3 Outcomes:
-The following work as mokes without a database:
+The following work as mocks without a database:
 - Appointments
 - Lab Results
 - Messages/notifications
