@@ -7,7 +7,13 @@
 
 #### 2. Tactic:
 
+Heartbeat signals are periodically sent from critical components to make sure that core services are operational and up to date. Such services include the triage service, so that actors can be sure that the queue and other components are up to date, as well as the prescription service and authentication services.
+
 #### 3. Design Manifestation:
+
+The main services that require a heartbeat system are:
+
+- **Triage System:** 
 
 #### 4. Testing Strategy:
 
