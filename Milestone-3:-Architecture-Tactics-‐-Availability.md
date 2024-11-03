@@ -36,9 +36,18 @@ The main services that require a heartbeat system are:
 
 #### 1. Checklist for Evaluation:
 
+- [ ] System lets specific actors log in
+- [ ] System detects unspecified actors 
+- [ ] unspecified actors are unable to log in if they try
+
 #### 2. Tactic:
 
+Exception management is an availability tactic that makes sure the system runs smoothly and stays available despite unexpected input. It catches an invalid input and handles it by throwing an exception, which prevents faulty input from proceeding and avoids system crashes.
+
+
 #### 3. Design Manifestation:
+
+While logging in the actors need to specify what they are logging in as (doctor, patient, nurse, receptionist), and if they enter something not from the given list the system will throw an exception and not let them log in with those credentials.
 
 #### 4. Testing Strategy:
 
