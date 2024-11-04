@@ -23,11 +23,23 @@ The main services that require a heartbeat system are:
 
 #### 1. Checklist for Evaluation:
 
+- [ ] System sends a working on fetching message when it receives a request to fetch data for the user
+- [ ] System shows "logging you in..." when it is working on logging the user in
+
 #### 2. Tactic:
+
+Ping/Echo allows users to receive verification when they request something. This reduces users' annoyance as they will be aware that their request is working even if it is taking a while.
 
 #### 3. Design Manifestation:
 
+The main systems that will need this are:
+-**User Log In** which will need to confirm to users that it is loading their data
+-**View lab results** users will need to know that their lab results are coming
+-**Triage Results** users will want confirmation that they triage was completed and that they are just waiting for the results
+
 #### 4. Testing Strategy:
+
+We will test this manually by running our system and clicking on things such as login and view results and verify that the user gets a verification message letting them know that their request is being processed. 
 
 
 ***
