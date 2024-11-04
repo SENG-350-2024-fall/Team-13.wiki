@@ -38,7 +38,7 @@ sends confirmation to users that it is loading their data
 - **View lab results:** 
 informs users that their lab results are coming
 - **Triage Results:** 
-confirmations that user's triage was completed and that they are just waiting for the results
+confirms that user's triage was completed and that they are just waiting for the results
 
 #### 4. Testing Strategy:
 
