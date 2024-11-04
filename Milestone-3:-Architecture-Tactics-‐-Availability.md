@@ -33,11 +33,11 @@ Ping/Echo allows users to receive verification when they request something. This
 #### 3. Design Manifestation:
 
 The main systems that will need this are:
--**User Log In:** 
+- **User Log In:** 
 sends confirmation to users that it is loading their data
--**View lab results:** 
+- **View lab results:** 
 informs users that their lab results are coming
--**Triage Results:** 
+- **Triage Results:** 
 confirmations that user's triage was completed and that they are just waiting for the results
 
 #### 4. Testing Strategy:
