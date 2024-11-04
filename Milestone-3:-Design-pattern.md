@@ -18,8 +18,11 @@ In our system, we will be using the decorator pattern to get the cost of the hos
 # State pattern
 
 ### General description:
+The state pattern involves the different states that the system goes though in various points of time to keep track of what state the system currently is in and which state will come next
 
 ### Manifestation in the system: 
+The state pattern will first be implemented in our system with log in/log out where one state is logged in and the other is logged out. The user can switch between these two states and the actions that the user can perform in each of these states are different. 
+The state pattern can also be used in our system's virtual triage. For example, "waiting for placement", "high severity", "medium severity" and "low severity". 
 
 ***
 
