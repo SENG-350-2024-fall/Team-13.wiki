@@ -14,6 +14,8 @@ The following work as mocks without a database:
 - Patient Records
 - Referrals
 
+- [x] Set up some of a database: mainly for login and triage
+
 Add more the following actors:
 - [x] Pharmasist 
 - [x] Receptionist
