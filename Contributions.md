@@ -22,7 +22,7 @@ Receptionist Diagram and Use Case Description Tables| Shounit
 Task | Team member
 -- | --
 Tactic Ping/Echo, state pattern, update patient UML, update incremental construction| Aleksia
-x| Arfaz
+Decorator Pattern, Singleton Pattern, System Design and Architecture, Website Development | Arfaz
 x| Isaak
 Facade Pattern, Adapter Pattern, Removal From Service Tactic, Doctor + Nurse updated UML Diagram| Shaban
 Exception management tactic, Retry tactic, Decorator pattern, Receptionist UML diagram| Shounit
