@@ -17,5 +17,15 @@ Receptionist Diagram and Use Case Description Tables| Shounit
 | Isaak | Sequence Diagrams, Data Flow Diagrams |
 | Shounit | Activity Diagram + textual description, Deployment Diagram + textual description |
 
+# Milestone 3
+
+Task | Team member
+-- | --
+State  | Aleksia
+Patient Diagram and Use Case Description Tables| Arfaz
+Pharmacist Diagram and Use Case Description Tables| Isaak
+Nurse Diagram and Use Case Description Tables| Shaban
+Receptionist Diagram and Use Case Description Tables| Shounit
+
 
 
