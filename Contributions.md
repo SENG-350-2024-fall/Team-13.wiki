@@ -21,7 +21,7 @@ Receptionist Diagram and Use Case Description Tables| Shounit
 
 Task | Team member
 -- | --
-Tactic - Ping/Echo, state pattern, update doctor UML| Aleksia
+Tactic Ping/Echo, state pattern, update doctor UML| Aleksia
 x| Arfaz
 x| Isaak
 x| Shaban
