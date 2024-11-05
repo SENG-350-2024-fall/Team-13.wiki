@@ -40,28 +40,34 @@ receipt.addItem(new ReceiptItem("Pain Assessment", 10));
 console.log(receipt.getTotal());  // Total cost calculated dynamically
 ```
 
-### PlantUML Diagram:
+### UML Diagram:
 
 ![rec-1](https://github.com/user-attachments/assets/a24c2905-5308-4939-865e-d714f62a881c)
 
-```plantuml
-@startuml
-class Receipt {
-    - items: ReceiptItem[]
-    - total: number
-    + addItem(item: ReceiptItem)
-    + getItems(): ReceiptItem[]
-    + getTotal(): number
-}
 
-class ReceiptItem {
-    + description: string
-    + cost: number
-}
+<details>
+  <summary>PlantUML Script</summary>
 
-Receipt "1" o-- "*" ReceiptItem : contains
-@enduml
-```
+  ```plantuml
+  @startuml
+  class Receipt {
+      - items: ReceiptItem[]
+      - total: number
+      + addItem(item: ReceiptItem)
+      + getItems(): ReceiptItem[]
+      + getTotal(): number
+  }
+
+  class ReceiptItem {
+      + description: string
+      + cost: number
+  }
+
+  Receipt "1" o-- "*" ReceiptItem : contains
+  @enduml
+  ```
+
+</details>
 
 ***
 
@@ -108,6 +114,9 @@ console.log(receiptManager1 === receiptManager2); // true
 
 ![rec-2](https://github.com/user-attachments/assets/45c70b75-58f5-419f-9e22-1cced5b37e65)
 
+<details>
+  <summary>PlantUML Script</summary>
+
 ```plantuml
 @startuml
 class ReceiptManager {
@@ -123,6 +132,7 @@ ReceiptManager --|> Receipt
 ReceiptManager : <<Singleton>>
 @enduml
 ```
+</details>
 
 ## State pattern
 
