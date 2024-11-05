@@ -24,7 +24,7 @@ Task | Team member
 Tactic Ping/Echo, state pattern, update patient UML, update incremental construction| Aleksia
 x| Arfaz
 x| Isaak
-Facade Pattern, Adapter Patter, Removal From Service Tactic, Doctor + Nurse updated UML Diagram| Shaban
+Facade Pattern, Adapter Pattern, Removal From Service Tactic, Doctor + Nurse updated UML Diagram| Shaban
 Exception management tactic, Retry tactic, Decorator pattern, Receptionist UML diagram| Shounit
 
 
