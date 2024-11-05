@@ -1,4 +1,5 @@
-We changed the following Use case diagrams to make then more cohesive. Before a lot of the elements were more individual and did not interact with one another as much so we changed it to make them cohesive with one other to improve the outcome.
+We changed the following Use case diagrams to make them more cohesive. Before, many of the elements were more individual and did not interact with one another as much, so we changed it to make them cohesive to improve the outcome.
+
 **Doctor**
 ![doctor](https://github.com/user-attachments/assets/9375f3b7-10de-4111-822d-d041b5aa573a)
 
