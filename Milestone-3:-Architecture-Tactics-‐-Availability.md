@@ -71,6 +71,7 @@ Exception management is an availability tactic that makes sure the system runs s
 While logging in the actors need to specify what they are logging in as (doctor, patient, nurse, receptionist), and if they enter something not from the given list the system will throw an exception and not let them log in with those credentials.
 
 #### 4. Testing Strategy:
+This will be tested manually by inputting correct, and incorrect information at log-in to verify we are catching exceptions correctly.
 
 
 ***
@@ -78,12 +79,18 @@ While logging in the actors need to specify what they are logging in as (doctor,
 # Tactic 4: Retry
 
 #### 1. Checklist for Evaluation:
+-[] If incorrect information is given the system will ask to retry
+-[] If data fetch is unsuccessful the system will ask to retry 
+-[] If given correct information the system does not retry 
 
 #### 2. Tactic:
+The retry tactics ensure the system keeps running if none or incorrect information is given. It does so by retrying until the correct information is given/fetched. This makes sure that the system is running how it should and incorrect information doesn't cause the system to stop working as intended.
 
 #### 3. Design Manifestation:
+In our design, we use this by catching any exceptions, and if an exception is caught we are asked to retry until the system gets the proper information.
 
 #### 4. Testing Strategy:
+This will be tested manually by giving correct and incorrect information. When given the correct information the system should run as expected, and when given incorrect information the system should ask to retry until correct information has been given
 
 
 ***
@@ -93,16 +100,16 @@ While logging in the actors need to specify what they are logging in as (doctor,
 #### 1. Checklist for Evaluation:
 - [ ] Find the parts in the system that either need to be turned off, or removed. 
 - [ ] Features that cannot be clicked will appear in grey.
-    - [ ] If the feature is greyed out for a specific reason, user will be able to see the reason. 
+    - [ ] If the feature is greyed out for a specific reason, the user will be able to see the reason. 
 
 #### 2. Tactic:
-- [ ] Removal From Service is a tactic that involves temporarily removing features that either need to be updated, require maintance, or are unavailable, either due to user restrictions, or unmet requirements. For instance, if a user is creating a password, the 'Save' button should be greyed out until all the boxes have been filled. 
+- [ ] Removal From Service is a tactic that involves temporarily removing features that either need to be updated, require maintenance, or are unavailable, either due to user restrictions, or unmet requirements. For instance, if a user is creating a password, the 'Save' button should be greyed out until all the boxes have been filled. 
 
 #### 3. Design Manifestation:
 - [ ] In the user interface, features that cannot be accessed will be:
      - [ ] Greyed out
-         - [ ] If due to unmet requirement issue, a message will appear to let the user know. 
+         - [ ] If due to an unmet requirement issue, a message will appear to let the user know. 
 
 #### 4. Testing Strategy:
-- [ ] Manually test that greyed out features aren't clickable
-- [ ] Manuall test that if there is a restriction on why the feature is greyed out, display the message. 
+- [ ] Manually test that greyed-out features aren't clickable
+- [ ] Manual test that if there is a restriction on why the feature is greyed out, display the message. 
