@@ -7,17 +7,19 @@
 
 #### Milestone 3 Outcomes:
 The following work as mocks without a database:
-- Appointments
+- Appointments 
 - Lab Results
 - Messages/notifications
 - Presciptions/medication
 - Patient Records
 - Referrals
 
+Additional 
+
 - [x] Set up some of a database: mainly for login and triage
 
 Add more the following actors:
-- [x] Pharmasist 
+- [x] Pharmacist 
 - [x] Receptionist
 
 #### Milestone 4 Outcomes:
