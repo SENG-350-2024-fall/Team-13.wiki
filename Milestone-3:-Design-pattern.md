@@ -148,12 +148,14 @@ The state pattern can also be used in our system's virtual triage. For example, 
 ## Facade pattern
 
 ### General description:
+- [ ] Simplifies a complex system by providing an easy-to-use, which hides unecessary and complex details. 
 
 ### Manifestation in the system: 
+- [ ] In our system, this pattern controls dashboard views. Patients see only their own status, while doctors see all patient statuses. This ensures each user sees only what’s relevant to them.
 
 ***
 
-## Adapter pattern (Shaban)
+## Adapter pattern
 
 ### General description:
 - [ ] Adapter Pattern's purpose is to convert one class's interface into another interface that clients expect. It enables classes to work with each other who wouldn't be able to due to incompatible interfaces. 
