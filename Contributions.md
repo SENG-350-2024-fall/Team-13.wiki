@@ -21,11 +21,11 @@ Receptionist Diagram and Use Case Description Tables| Shounit
 
 Task | Team member
 -- | --
-State  | Aleksia
-Patient Diagram and Use Case Description Tables| Arfaz
-Pharmacist Diagram and Use Case Description Tables| Isaak
-Nurse Diagram and Use Case Description Tables| Shaban
-Receptionist Diagram and Use Case Description Tables| Shounit
+Tactic - Ping/Echo, state pattern, update doctor UML| Aleksia
+x| Arfaz
+x| Isaak
+x| Shaban
+x| Shounit
 
 
 
