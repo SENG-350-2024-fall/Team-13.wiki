@@ -15,8 +15,8 @@ The following work as mocks without a database:
 - Referrals
 
 Add more the following actors:
--[x] Pharmasist 
--[x] Receptionist
+-([x]) Pharmasist 
+-([x]) Receptionist
 
 #### Milestone 4 Outcomes:
 Add the following databases:
