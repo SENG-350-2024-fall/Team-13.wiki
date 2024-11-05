@@ -159,4 +159,5 @@ The state pattern can also be used in our system's virtual triage. For example, 
 - [ ] Adapter Pattern's purpose is to convert one class's interface into another interface that clients expect. It enables classes to work with each other who wouldn't be able to due to incompatible interfaces. 
 
 ### Manifestation in the system:
-- [ ] ?
+- [ ] Shared elements in dashboard:
+     - [ ] system can display relevent data related to all users to remove duplicate components.
