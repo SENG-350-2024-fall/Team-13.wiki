@@ -85,9 +85,18 @@ While logging in the actors need to specify what they are logging in as (doctor,
 # Tactic 5: Removal From Service
 
 #### 1. Checklist for Evaluation:
+- [ ] Find the parts in the system that either need to be turned off, or removed. 
+- [ ] Features that cannot be clicked will appear in grey.
+    - [ ] If the feature is greyed out for a specific reason, user will be able to see the reason. 
 
 #### 2. Tactic:
+- [ ] Removal From Service is a tactic that involves temporarily removing features that either need to be updated, require maintance, or are unavailable, either due to user restrictions, or unmet requirements. For instance, if a user is creating a password, the 'Save' button should be greyed out until all the boxes have been filled. 
 
 #### 3. Design Manifestation:
+- [ ] In the user interface, features that cannot be accessed will be:
+     - [ ] Greyed out
+         - [ ] If due to unmet requirement issue, a message will appear to let the user know. 
 
 #### 4. Testing Strategy:
+- [ ] Manually test that greyed out features aren't clickable
+- [ ] Manuall test that if there is a restriction on why the feature is greyed out, display the message. 
