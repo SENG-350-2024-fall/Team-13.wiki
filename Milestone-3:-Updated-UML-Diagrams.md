@@ -9,4 +9,6 @@ We changed the following Use case diagrams to make them more cohesive. Before, m
 **Patient**
 ![image](https://github.com/user-attachments/assets/60d642c0-e64f-4991-9252-50af75655164)
 
+**Pharmacist**
+![image](https://github.com/user-attachments/assets/aa3ac235-ca11-45e9-be73-e4044661953c)
 
