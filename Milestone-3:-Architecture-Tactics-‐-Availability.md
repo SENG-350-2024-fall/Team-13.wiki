@@ -13,9 +13,15 @@ Heartbeat signals are periodically sent from critical components to make sure th
 
 The main services that require a heartbeat system are:
 
-- **Triage System:** 
+- **Triage System:** To make sure that the triage data is up to date and actively updating the queue.
+- **Prescription System:** To ensure that people's prescriptions are being provided in a timely manner.
+- **Authentication Service:** To help sign the correct actors into the correct dashboards so they can access all of the services.
 
 #### 4. Testing Strategy:
+
+- Simulate a missed heartbeat by pausing a service and observing if the monitoring service detects the issue within the expected timeframe.
+- Adjust heartbeat frequencies to test load balance and detection response times.
+- Validate the alert and recovery mechanisms
 
 ***
 
