@@ -2,6 +2,9 @@
 
 ![ucd](https://github.com/user-attachments/assets/72ddb0c0-919c-4644-8ffe-13df8ecdd79d)
 
+![image](https://github.com/user-attachments/assets/2b670030-cf81-4b63-8ea0-dd0007b8f8af)
+
+
 # Use Cases:
 
 ### Use Case: **Create Account**
