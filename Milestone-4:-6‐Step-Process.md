@@ -25,8 +25,10 @@ We will use the following questions to assess our design:
 * Are architectural tactics used? Are they used appropriately?
 * Does the design include well implemented design patterns?
 
-
 ## Review Plan
+The **participants** for the reviewers will be the creators of the alternate Mister ED designs. These are crucial stakeholders in the design of Mister ED as they too are trying to benefit from the implementation of this design. Furthermore, they have a good understanding of the requirements of this design.
+
+We will conduct three separate reviews with three separate groups on the 19th, 20th and 22nd from 11:30 to 12:30. Each group will use the questions that they prepare for their own design to evaluate the design of others.
 
 ## Review Results
 
