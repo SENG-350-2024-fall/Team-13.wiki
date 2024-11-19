@@ -55,11 +55,10 @@ Each view in the **Mister ED** system is documented following a structured appro
    - Visual representations of the components and their interactions. Diagrams can include:
      - **Component Diagrams** (Logical View)
      - **Process Flow Diagrams** (Process View)
-     - **Deployment Diagrams** (Physical View)
      - **Sequence Diagrams** for specific user scenarios
      
 5. **Mapping to Other Views:**
-   - Shows how the components or processes in the view map to other views. This can be done via mapping tables or cross-view diagrams to show relationships between views (e.g., Logical View to Physical View, Process View to Logical View).
+   - Shows how the components or processes in the view map to other views. This can be done via mapping tables or cross-view diagrams to show relationships between views.
    
 6. **Variability:**
    - Any role-based or configuration-specific variability in how the system behaves in this view, based on different user roles (e.g., patient, doctor, pharmacist) and interactions with the system.
@@ -70,6 +69,8 @@ Each view is documented with an emphasis on clarity, completeness, and consisten
 ## Architecture Background
 
 ### Problem Overview
+
+Healthcare workers and patients collectively have expressed their dissatisfaction with the current way that emergency departments operate. Patients will come to the emergency department with low-priority ailments, wasting emergency department resources. The patients are also dissatisfied with the amount of time they have to wait for cursory assessments and low-effort analyses from doctors.
 
 #### System Overview
 The **Mister ED** system is designed to support healthcare environments, focusing on managing interactions between different types of medical staff (e.g., doctors, nurses, pharmacists, receptionists) and patients. It serves as a central platform for the secure management of patient information, prescriptions, appointments, and triage status, with a particular emphasis on role-based access control.
