@@ -40,12 +40,13 @@ A graphical representation of key functional modules. Modules include:
 - Communication Module
 
 #### Element Catalogue
+| **Element**                | **Description**                                                |
+|----------------------------|---------------------------------------------------------------|
+| Authentication Module      | Handles login and role verification                           |
+| Role Management Module     | Access control and changes to GUI based on user               |
+| Prescription Management Module | Ensures secure assignment of prescriptions                |
+| Communication Module       | Allows specified roles to communicate with each other         |
 
-|**Element**|**Description**|
-|Authentication Module|Handles login and role verification|
-|Role Management Module|Access control and changes to GUI based on user|
-|Prescription Management Module|Ensures secure assignment of prescriptions|
-|Communication Module|Allows specified roles to communicate with each other|
 
 #### Variability Guide
 
