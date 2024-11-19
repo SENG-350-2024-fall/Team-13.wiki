@@ -56,7 +56,8 @@ package "Mister ED System" {
 [Role Management Module] --> [Task Delegation Module] : Assigns Tasks
 [Communication Module] <-- [Task Delegation Module] : Enables Collaboration
 [Prescription Management Module] --> [Communication Module] : Shares Updates
-@enduml```
+@enduml
+```
 
 #### Element Catalogue
 | **Element**                | **Description**                                                |
