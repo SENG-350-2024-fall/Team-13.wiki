@@ -2,6 +2,7 @@
 
 ## Purpose of Review
 This review aims to validate that our site, "Mister ED," is satisfactory, supports virtual triage, patient information, and doctor appointments, and is usable by Doctors, Patients, Nurses, Receptionists, and Pharmacists.
+
 ###Questions:
 *Does the architecture adequately address accessibility for patients of varying technical literacy?
 *Are security measures in place to protect private health data?
