@@ -1,4 +1,4 @@
-# ICU 360 Software Architecture Document
+# Mister ED Software Architecture Document
 
 ## Documentation Roadmap and Overview
 
