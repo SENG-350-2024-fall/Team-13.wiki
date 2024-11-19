@@ -30,7 +30,6 @@ The **Software Architecture Document (SAD)** is organized into several distinct 
    - Describes the various architectural views that represent different perspectives of the system:
      - **Logical View**: Represents the system’s functional modules and their interactions.
      - **Process View**: Focuses on system processes, workflows, and their execution.
-     - **Physical View**: Details the system’s deployment on hardware and how components are distributed across physical resources.
    
 4. **Mapping Between Views**
    - Demonstrates how elements from different views are related to each other, showing the flow of information and dependencies across views.
