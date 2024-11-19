@@ -41,23 +41,8 @@ A graphical representation of key functional modules. Modules include:
 
 Below is the logical view of the Mister ED system. This diagram illustrates the functional modules and their interactions:
 
-```plantuml
-@startuml
-package "Mister ED System" {
-    [Authentication Module]
-    [Role Management Module]
-    [Prescription Management Module]
-    [Task Delegation Module]
-    [Communication Module]
-}
+![image](https://github.com/user-attachments/assets/5f3b43a9-9d85-4e92-8509-d0a847b1948c)
 
-[Authentication Module] --> [Role Management Module] : Verifies User Role
-[Role Management Module] --> [Prescription Management Module] : Controls Access
-[Role Management Module] --> [Task Delegation Module] : Assigns Tasks
-[Communication Module] <-- [Task Delegation Module] : Enables Collaboration
-[Prescription Management Module] --> [Communication Module] : Shares Updates
-@enduml
-```
 
 #### Element Catalogue
 | **Element**                | **Description**                                                |
