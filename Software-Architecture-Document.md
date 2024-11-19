@@ -32,13 +32,6 @@
 
 #### Primary Presentation
 
-A graphical representation of key functional modules. Modules include:
-
-- Authentication Module
-- Role Management Module
-- Prescription Management Module
-- Communication Module
-
 Below is the logical view of the Mister ED system. This diagram illustrates the functional modules and their interactions:
 
 ![image](https://github.com/user-attachments/assets/5f3b43a9-9d85-4e92-8509-d0a847b1948c)
@@ -70,6 +63,33 @@ Access control:
 - Pharmacists are able to provide prescriptions and confirm prescription orders, fills, and refills
 
 ### Process View
+
+#### Primary Presentation
+
+Below is the process view of the Mister ED system. This sequence diagram illustrates the functional modules and their interactions:
+
+![systemsequence](https://github.com/user-attachments/assets/28544693-d117-4abd-8cc4-b6c49f866ea9)
+
+#### Element Catalogue
+
+| **Module**                  | **Description**                                                                                   |
+|-----------------------------|---------------------------------------------------------------------------------------------------|
+| User                     | The individual interacting with the system, such as a Patient, Receptionist, Doctor, Nurse, or Pharmacist. |
+| System                   | The main system that handles user authentication, data access control, and responds to user actions. |
+| Patient Dashboard        | Displays medical information, but with view-only access. Patients can send messages to medical staff. |
+| Receptionist Dashboard  | Allows the receptionist to schedule appointments and add patients to the queue.                    |
+| Doctor Dashboard         | Displays patient medical data and allows the doctor to modify patient records and prescriptions, and submit recommendations. |
+| Nurse Dashboard          | Displays triage-related information and allows the nurse to update triage status.                  |
+| Pharmacist Dashboard     | Displays prescriptions and allows the pharmacist to add new prescriptions and confirm fills or refills. |
+| Medical Staff Communication | Facilitates communication between patients and medical staff by sending messages.             |
+| Appointment Scheduling   | Manages the scheduling of appointments by receptionists, storing them in the system.               |
+| Patient Queue Management | Allows receptionists to manage the queue and add patients to it.                                  |
+| Prescription Management  | Handles the management of prescriptions, including modifications and confirmations by doctors and pharmacists. |
+| Triage Management        | Handles triage status updates by nurses for patients undergoing triage.                           |
+| Logout Process           | The system handles user logout and returns the user to the login page.                           |
+
+
+#### Variability Guide
 
 ### Related Views
 
