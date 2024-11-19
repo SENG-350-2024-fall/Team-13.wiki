@@ -18,16 +18,12 @@ We are going to concentrate our review mainly on the following artifacts:
 
 
 ## Question Set
-We will use the following questions to asses our design:
+We will use the following questions to assess our design:
 * Have all relevant stakeholders (patients, doctors, nurses, pharmacists, receptionist) been identified?
-* Does the documentation explicitly address their key concerns (e.g., usability for patients)?
-* Does the deployment view illustrate scalability under load spikes?
-* Are all critical workflows, such as patient registration, triage results, and data upload, fully documented?
-* Are failure recovery and redundancy mechanisms specified?
-* Are encryption and authentication mechanisms compliant with legal and ethical standards?
-* Is data storage and transmission in line with HIPAA or GDPR?
-* Are architectural tactics used appropriately?
-* Does the design include the correct use of design patterns?
+* Does the documentation explicitly address their key concerns (e.g. usability for patients)?
+* Are all critical workflows, such as patient registration, triage results, and data uploads, fully documented?
+* Are architectural tactics used? Are they used appropriately?
+* Does the design include well implemented design patterns?
 
 
 ## Review Plan
