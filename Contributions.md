@@ -27,5 +27,15 @@ x| Isaak
 Facade Pattern, Adapter Pattern, Removal From Service Tactic, Doctor + Nurse updated UML Diagram| Shaban
 Exception management tactic, Retry tactic, Decorator pattern, Receptionist UML diagram| Shounit
 
+# Milestone 4
+
+Task | Team member
+-- | --
+6-step review| Aleksia
+Website Development| Arfaz
+Architectural Document Draft| Isaak
+Update Diagrams| Shaban
+Update Architectural Document after review| Shounit
+
 
 
