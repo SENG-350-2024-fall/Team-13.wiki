@@ -47,22 +47,23 @@ We discussed our design with group 5 on the 19th and group 11 on the 22nd. The f
 
 *As both teams pointed out, we had yet to implement a deployment view when we conducted the review sessions.*
 
-- [] Are all critical workflows fully documented, such as patient registration, triage results, and data uploads?
+- [ ] Are all critical workflows fully documented, such as patient registration, triage results, and data uploads?
 
-* Both teams pointed out that our architecture design was lacking critical workflows.* 
+*Both teams pointed out that our architecture design was lacking critical workflows.* 
 
-- [] Are failure recovery and redundancy mechanisms specified?
+- [ ] Are failure recovery and redundancy mechanisms specified?
 
-* We need to add failure recovery and redundancy mechanisms.*
+*We need to add failure recovery and redundancy mechanisms.*
 
 - [x] Are encryption and authentication mechanisms compliant with legal and ethical standards?
 
-* This was included, however, Team 11 pointed out that it was hard to find as they had to control F 'hippa' to find it. *
+* This was included, however, Team 11 pointed out that it was hard to find as they had to control F 'hippa' to find it.*
+
 - [x] Is data storage and transmission in line with HIPAA or GDPR?
 
 *Both teams found that this was stated in the architecture design.*
 
-- [] Extra comments?
+- [ ] Extra comments?
 
 *Team 11 mentioned that our architecture design would be improved if it was easier to navigate.*
 
