@@ -68,3 +68,8 @@ We discussed our design with group 5 on the 19th and group 11 on the 22nd. The f
 *Team 11 mentioned that our architecture design would be improved if it was easier to navigate.*
 
 ## Analysis of Results
+There where two main take aways from these review sessions:
+
+1. We need to better organize our document in an easier way to navigate. For example, the key concerns could be more clearly explained and would even benefit from their sections in the document. Furthermore, the encryptions and authentication mechanisms could be easier to find in the document by being stated more clearly. 
+
+2. Our document requires the addition of some crucial sections to our architectural design: Deployment View, Critical Workflows, Failure Recovery and Redundancy Mechanisms. 
