@@ -38,12 +38,32 @@ We discussed our design with group 5 on the 19th and group 11 on the 22nd. The f
 - [x] Have all relevant stakeholders (patients, doctors, nurses, pharmacists, receptionist) been identified?
 
 *Both teams stated that we did indeed identify all relevant stakeholder. Team 11 specified that they could be found in Access Control.*
-* Does the documentation explicitly address their key concerns (e.g. usability for patients)?
-* Does the deployment view illustrate scalability under load spikes?
-* Are all critical workflows, such as patient registration, triage results, and data uploads, fully documented?
-* Are failure recovery and redundancy mechanisms specified?
-* Are encryption and authentication mechanisms compliant with legal and ethical standards?
-* Is data storage and transmission in line with HIPAA or GDPR?
-* Extra comments?
+
+- [x] Does the documentation explicitly address their key concerns (e.g. usability for patients)?
+
+*Both teams stated that their key concerns were addressed. Team 11 specified that they found their concerns addressed in the Sequence Diagram however, they also thought that the documentation would benefit from a specific section that stated everything more clearly*
+
+- [] Does the deployment view illustrate scalability under load spikes?
+
+*As both teams pointed out, we had yet to implement a deployment view when we conducted the review sessions.*
+
+- [] Are all critical workflows fully documented, such as patient registration, triage results, and data uploads?
+
+* Both teams pointed out that our architecture design was lacking critical workflows.* 
+
+- [] Are failure recovery and redundancy mechanisms specified?
+
+* We need to add failure recovery and redundancy mechanisms.*
+
+- [x] Are encryption and authentication mechanisms compliant with legal and ethical standards?
+
+* This was included, however, Team 11 pointed out that it was hard to find as they had to control F 'hippa' to find it. *
+- [x] Is data storage and transmission in line with HIPAA or GDPR?
+
+*Both teams found that this was stated in the architecture design.*
+
+- [] Extra comments?
+
+*Team 11 mentioned that our architecture design would be improved if it was easier to navigate.*
 
 ## Analysis of Results
