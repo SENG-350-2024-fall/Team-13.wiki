@@ -43,7 +43,7 @@ We discussed our design with group 5 on the 19th and group 11 on the 22nd. The f
 
 *Both teams stated that their key concerns were addressed. Team 11 specified that they found their concerns addressed in the Sequence Diagram however, they also thought that the documentation would benefit from a specific section that stated everything more clearly*
 
-- [] Does the deployment view illustrate scalability under load spikes?
+- [ ] Does the deployment view illustrate scalability under load spikes?
 
 *As both teams pointed out, we had yet to implement a deployment view when we conducted the review sessions.*
 
@@ -57,7 +57,7 @@ We discussed our design with group 5 on the 19th and group 11 on the 22nd. The f
 
 - [x] Are encryption and authentication mechanisms compliant with legal and ethical standards?
 
-* This was included, however, Team 11 pointed out that it was hard to find as they had to control F 'hippa' to find it.*
+*This was included, however, Team 11 pointed out that it was hard to find as they had to control F 'hippa' to find it.*
 
 - [x] Is data storage and transmission in line with HIPAA or GDPR?
 
