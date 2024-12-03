@@ -34,10 +34,10 @@ The **participants** for the reviewers will be the creators of the alternate "Mi
 We will conduct three separate reviews with two groups on the 19th and 22nd from 11:30 to 12:30. Each group will ask the other team if their design meets the requirements they established in the abovementioned part.
 
 ## Review Results
-We discussed our design with group 5 on the 19th and group 11 on the 22nd. The following is the answers to our questions:
+We discussed our design with Group 5 on the 19th and Group 11 on the 22nd. The following are the answers to our questions:
 - [x] Have all relevant stakeholders (patients, doctors, nurses, pharmacists, receptionist) been identified?
 
-*Both teams stated that we did indeed identify all relevant stakeholder. Team 11 specified that they could be found in Access Control.*
+*Both teams stated that we did indeed identify all relevant stakeholders. Team 11 specified that they could be found in Access Control.*
 
 - [x] Does the documentation explicitly address their key concerns (e.g. usability for patients)?
 
@@ -68,7 +68,7 @@ We discussed our design with group 5 on the 19th and group 11 on the 22nd. The f
 *Team 11 mentioned that our architecture design would be improved if it was easier to navigate.*
 
 ## Analysis of Results
-There where two main take aways from these review sessions:
+There were two main takeaways from these review sessions:
 
 1. We need to better organize our document in an easier way to navigate. For example, the key concerns could be more clearly explained and would even benefit from their sections in the document. Furthermore, the encryptions and authentication mechanisms could be easier to find in the document by being stated more clearly. 
 
