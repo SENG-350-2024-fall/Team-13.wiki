@@ -70,6 +70,6 @@ We discussed our design with Group 5 on the 19th and Group 11 on the 22nd. The f
 ## Analysis of Results
 There were two main takeaways from these review sessions:
 
-1. We need to better organize our document in an easier way to navigate. For example, the key concerns could be more clearly explained and would even benefit from their sections in the document. Furthermore, the encryptions and authentication mechanisms could be easier to find in the document by being stated more clearly. 
+1. We need to better **organize** our document in an easier way to navigate. For example, the key **concerns** could be more clearly explained and would even benefit from their sections in the document. Furthermore, the encryptions and authentication mechanisms could be easier to find in the document by being stated more clearly. 
 
-2. Our document requires the addition of some crucial sections to our architectural design: Deployment View, Critical Workflows, Failure Recovery and Redundancy Mechanisms. 
+2. Furthermore, our document requires **additional crucial sections** to our architectural design: **Deployment View, Critical Workflows, Failure Recovery and Redundancy Mechanisms**. 
