@@ -250,10 +250,23 @@ Access control:
 
 ### Deployment View
 
-## Deployment Diagram 
+#### Deployment Diagram 
 <img width="783" alt="Screenshot 2024-12-06 at 4 02 15 AM" src="https://github.com/user-attachments/assets/1a918fe7-f792-4660-a06c-a3744b9dcb74">
 
-## Element Catalog
+#### Element Catalog
+Patient device: a device owned by the prospective Mister ED users (patient), that is capable of installing and using Mister ED.
+Patient Records: a database consisting of the patient's medical records and personal information.
+Waitlist: a database consisting of the current waitlist of patients.
+Virtual Triage: A server where patients are triaged virtually by nurses.
+Receptionist Device: a device owned by the prospective Mister ED users (receptionist), that is capable of installing and using Mister ED.
+Nurse Device: a device owned by the prospective Mister ED users (nurse), that is capable of installing and using Mister ED.
+Doctor Device: a device owned by the prospective Mister ED users (doctor), that is capable of installing and using Mister ED.
+Mister ED: the Mister ED application.
+Notification: a feature in the Recoptions Mister ED that lets them send notifications to patients.
+Scheduler: a feature in the Recoptions Mister ED that lets them create appointments.
+Schedule: a feature in the Doctor Mister ED that lets them view their appointments.
+
+
 
 
 
