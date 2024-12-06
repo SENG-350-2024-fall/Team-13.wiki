@@ -248,6 +248,15 @@ Access control:
 - Nurses are able to change triage status
 - Pharmacists are able to provide prescriptions and confirm prescription orders, fills, and refills
 
+### Deployment View
+
+## Deployment Diagram 
+<img width="783" alt="Screenshot 2024-12-06 at 4 02 15 AM" src="https://github.com/user-attachments/assets/1a918fe7-f792-4660-a06c-a3744b9dcb74">
+
+## Element Catalog
+
+
+
 ### Related Views
 
 Logical View is the parent view of Process View
