@@ -24,9 +24,4 @@ Add more the following actors:
 
 #### Milestone 4 Outcomes:
 Add the following databases:
-- Accounts (including: usernames and passwords)
-- Appointments scheduled (linked to accounts with ids)
-- Messages
-- Prescriptions
-- Referals
-- Lab Results 
+- [x] Users
