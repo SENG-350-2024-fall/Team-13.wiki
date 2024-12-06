@@ -149,18 +149,18 @@ The **Mister ED** system architecture adopts several key architectural approache
 7. **High Availability and Fault Tolerance**:
    - Given the critical nature of healthcare data, the architecture incorporates redundancy, load balancing, and automated failover to ensure that the system remains available even in the event of a failure. This approach is essential for providing continuous access to the system in healthcare settings.
 
-###Critical Workflow
+### Critical Workflow
 
-####Description
+#### Description
 The workflow begins with the patient logging into the system, and providing their symptoms. Once completed they choose a hospital of their liking and convenience. Once their information has been confirmed, and only if it's correct they can proceed to the virtual triage with a nurse. Based on the triage the patient is either asked to come to the hospital, be put on the waitlist, or be given an appointment with the doctor to come later.
 
-####Actors
+#### Actors
 * Patient: provides symptoms and selects given services.
 * Nurse: Conducts virtual triage and determines the severity of symptoms.
 * Receptionist: Provides support during registration and verifies information.
 * Doctor: provides patient with treatment.
 
-####Steps in workflow
+####S teps in workflow
 
 **Patient Login**
 1. The patient uses their username and password to log in.
@@ -189,7 +189,7 @@ The workflow begins with the patient logging into the system, and providing thei
 3. The doctor treats the patient accordingly. 
 
 
-####Activity Diagram
+#### Activity Diagram
 <img width="887" alt="Screenshot 2024-12-06 at 5 17 50 AM" src="https://github.com/user-attachments/assets/a4c7f925-9ce3-480e-ba4b-813823d51342">
 
 
