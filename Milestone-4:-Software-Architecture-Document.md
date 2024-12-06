@@ -160,7 +160,7 @@ The workflow begins with the patient logging into the system, and providing thei
 * Receptionist: Provides support during registration and verifies information.
 * Doctor: provides patient with treatment.
 
-####S teps in workflow
+#### Steps in workflow
 
 **Patient Login**
 1. The patient uses their username and password to log in.
