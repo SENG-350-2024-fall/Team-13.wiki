@@ -149,6 +149,21 @@ The **Mister ED** system architecture adopts several key architectural approache
 7. **High Availability and Fault Tolerance**:
    - Given the critical nature of healthcare data, the architecture incorporates redundancy, load balancing, and automated failover to ensure that the system remains available even in the event of a failure. This approach is essential for providing continuous access to the system in healthcare settings.
 
+#### Failure Recovery 
+
+##### Description
+Failure recovery and Redundancy mechanisms ensure the application is able to keep working in the case of failures. This is implemented using architecture tactics.
+
+##### Tactics
+* Removal From Service: Removal From Service is a tactic that involves temporarily removing features that either need to be updated, require maintenance, or are unavailable, either due to user restrictions, or unmet requirements. For instance, if a user is creating a password, the 'Save' button should be greyed out until all the boxes have been filled.
+
+* Retry: The retry tactics ensure the system keeps running if none or incorrect information is given. It does so by retrying until the correct information is given/fetched. This makes sure that the system is running how it should and incorrect information doesn't cause the system to stop working as intended, hence can recover from possible failure.
+
+* Exception Management: Exception management is an availability tactic that makes sure the system runs smoothly and stays available despite unexpected input. It catches an invalid input and handles it by throwing an exception, which prevents faulty input from proceeding and avoids system crashes.
+
+
+
+
 #### Critical Workflow
 
 ##### Description
@@ -346,3 +361,13 @@ Logical View is the parent view of Process View
 https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template
 
 ## Glossary and Acronyms
+Actors: any entity that interacts with the system.
+Authentication: The process of verifying a user's identity to give access to the system.
+Emergency Department (ED): A medical facility dedicated to providing immediate care for urgent and emergency cases.
+Virtual Triage: An online assessment done by a nurse.
+Notification: A message sent to a patient to inform them of their next steps, such as arriving at the hospital or confirming an appointment.
+ED: Emergency Department
+GUI: Graphical User Interface
+
+
+
