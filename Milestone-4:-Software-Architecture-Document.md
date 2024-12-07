@@ -361,13 +361,13 @@ Logical View is the parent view of Process View
 https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template
 
 ## Glossary and Acronyms
-Actors: any entity that interacts with the system.
-Authentication: The process of verifying a user's identity to give access to the system.
-Emergency Department (ED): A medical facility dedicated to providing immediate care for urgent and emergency cases.
-Virtual Triage: An online assessment done by a nurse.
-Notification: A message sent to a patient to inform them of their next steps, such as arriving at the hospital or confirming an appointment.
-ED: Emergency Department
-GUI: Graphical User Interface
+* Actors: any entity that interacts with the system.
+* Authentication: The process of verifying a user's identity to give access to the system.
+* Emergency Department (ED): A medical facility dedicated to providing immediate care for urgent and emergency cases.
+* Virtual Triage: An online assessment done by a nurse.
+* Notification: A message sent to a patient to inform them of their next steps, such as arriving at the hospital or confirming an appointment.
+* ED: Emergency Department
+* GUI: Graphical User Interface
 
 
 
