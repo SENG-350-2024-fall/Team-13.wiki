@@ -31,11 +31,11 @@ Exception management tactic, Retry tactic, Decorator pattern, Receptionist UML d
 
 Task | Team member
 -- | --
-6-step review| Aleksia
-Website Development| Arfaz
-Architectural Document Draft| Isaak
-Update Diagrams| Shaban
-Update Architectural Document after review| Shounit
+6-step review | Aleksia
+Website Development, Database Integration, Secure Client Authentication | Arfaz
+Architectural Document | Isaak
+Update Diagrams | Shaban
+Update Architectural Document after review | Shounit
 
 
 
