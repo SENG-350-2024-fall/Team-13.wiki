@@ -149,7 +149,7 @@ The **Mister ED** system architecture adopts several key architectural approache
 7. **High Availability and Fault Tolerance**:
    - Given the critical nature of healthcare data, the architecture incorporates redundancy, load balancing, and automated failover to ensure that the system remains available even in the event of a failure. This approach is essential for providing continuous access to the system in healthcare settings.
 
-#### Failure Recovery 
+#### Failure Recovery and Redundancy Mechanisms
 
 ##### Description
 Failure recovery and Redundancy mechanisms ensure the application is able to keep working in the case of failures. This is implemented using architecture tactics.
